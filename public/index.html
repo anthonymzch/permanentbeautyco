@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Permanent Beauty Co · Micropigmentación en Barcelona</title>
+<meta name="description" content="Micropigmentación de cejas, labios y mirada en Barcelona. Microblading, powder brows, softliner y más. Reserva tu cita.">
+<link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="icons/favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header id="header">
+  <div class="brand">Permanent Beauty Co</div>
+  <div class="nav">
+    <a href="#servicios" onclick="document.querySelector('.nav').classList.remove('open');document.querySelector('.burger').classList.remove('open')">Servicios</a>
+    <a href="#sobre" onclick="document.querySelector('.nav').classList.remove('open');document.querySelector('.burger').classList.remove('open')">El estudio</a>
+    <a href="#galeria" onclick="document.querySelector('.nav').classList.remove('open');document.querySelector('.burger').classList.remove('open')">Galería</a>
+    <a href="#faq" onclick="document.querySelector('.nav').classList.remove('open');document.querySelector('.burger').classList.remove('open')">FAQ</a>
+    <a href="#contacto" onclick="document.querySelector('.nav').classList.remove('open');document.querySelector('.burger').classList.remove('open')">Contacto</a>
+    <a href="#reservar" class="pill" onclick="document.querySelector('.nav').classList.remove('open');document.querySelector('.burger').classList.remove('open')">Reservar</a>
+  </div>
+  <button class="burger" aria-label="Menú" onclick="document.querySelector('.nav').classList.toggle('open');this.classList.toggle('open')"><span></span><span></span><span></span></button>
+</header>
+
+<section class="hero">
+  <div class="bg ph dark-overlay" style="background-image:url(images/hero.jpg)"></div>
+  <div class="vert">Micropigmentación de cejas, labios y mirada</div>
+  <div class="hero-inner">
+    <h1><span class="scr">Bienvenida a</span>Permanent Beauty Co</h1>
+    <div class="tag">Micropigmentación · Barcelona</div>
+    <div class="btns">
+      <a href="#servicios">Ver servicios</a>
+      <a href="#reservar" class="solid">Reservar cita</a>
+      <a href="#sobre">El estudio</a>
+    </div>
+    <div class="social">
+      <a href="https://wa.me/34644587949" target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21l1.6-4.4A8 8 0 1 1 12 20a8 8 0 0 1-3.9-1L3 21z"/><path d="M9 8.5c0 4 3 6.5 6 6.5" stroke-width="1.2"/></svg></a>
+      <a href="https://instagram.com/permanent.beauty.co" target="_blank" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a>
+      <a href="#contacto" aria-label="Ubicación"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 21s7-6.3 7-11a7 7 0 0 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></a>
+    </div>
+  </div>
+  <div class="scroll"><span>Desliza</span><i></i></div>
+</section>
+
+<section class="sec ph dark-overlay" id="servicios" style="background-image:url(images/servicios-fondo.jpg)">
+  <div class="inner">
+    <div class="head reveal"><div class="scr-title">Nuestros</div><div class="ser-title">Servicios</div></div>
+    <div class="svc-grid reveal">
+
+      <!-- CEJAS -->
+      <div class="cat">
+        <h3>Cejas</h3><div class="stem"></div>
+        <div class="nodes">
+          <div class="node"><div class="ic"><img src="images/icon_microblading.png" alt="Microblading" class="contain"></div><span>Microblading</span></div>
+          <div class="node"><div class="ic"><img src="images/icon_powderbrows.png" alt="Powder Brows" class="contain"></div><span>Powder Brows</span></div>
+          <div class="node"><div class="ic"><img src="images/icon-cejas-mixtas.png" alt="Cejas mixtas" class="contain"></div><span>Cejas mixtas</span></div>
+        </div>
+      </div>
+
+      <!-- DISEÑO -->
+      <div class="cat">
+        <h3>Diseño</h3><div class="stem"></div>
+        <div class="nodes">
+          <div class="node"><div class="ic"><img src="images/icon-diseno-cejas.png" alt="Diseño de cejas" class="contain"></div><span>Diseño de cejas</span></div>
+          <div class="node"><div class="ic"><img src="images/icon-laminado-cejas.png" alt="Laminado de cejas" class="contain"></div><span>Laminado de cejas</span></div>
+        </div>
+      </div>
+
+      <!-- LABIOS -->
+      <div class="cat">
+        <h3>Labios</h3><div class="stem"></div>
+        <div class="nodes">
+          <div class="node"><div class="ic"><img src="images/galeria-6.jpg" alt="Acuarela" style="object-position:50% 50%"></div><span>Acuarela</span></div>
+          <div class="node"><div class="ic"><img src="images/galeria-4.jpg" alt="Full Color" style="object-position:50% 50%"></div><span>Full Color</span></div>
+          <div class="node"><div class="ic"><img src="images/galeria-5.jpg" alt="Hidratación" style="object-position:50% 50%"></div><span>Hidratación</span></div>
+        </div>
+      </div>
+
+      <!-- MIRADA Y PESTAÑAS -->
+      <div class="cat">
+        <h3>Mirada y pestañas</h3><div class="stem"></div>
+        <div class="nodes">
+          <div class="node"><div class="ic"><img src="images/galeria-1.jpg" alt="Softliner clásico" style="object-position:50% 40%"></div><span>Softliner clásico</span></div>
+          <div class="node"><div class="ic"><img src="images/galeria-2.jpg" alt="Softliner cat eye" style="object-position:50% 35%"></div><span>Softliner cat eye</span></div>
+          <div class="node"><div class="ic"><img src="images/galeria-3.jpg" alt="Lifting / laminado" style="object-position:50% 45%"></div><span>Lifting / laminado</span></div>
+        </div>
+      </div>
+
+    </div>
+    <p class="svc-foot reveal">¿No sabes cuál es tu técnica? Te asesoro sin compromiso antes de reservar.</p>
+  </div>
+</section>
+
+<section class="sec light" id="sobre">
+  <div class="inner about">
+    <div class="pic reveal"><div class="ph" style="background-image:url(images/sobre-mi.jpg)" role="img" aria-label="Cabina de Permanent Beauty Co"></div></div>
+    <div class="reveal">
+      <div class="eyebrow">El estudio</div>
+      <h2>Un espacio pensado para ti</h2>
+      <p>En Permanent Beauty Co trabajamos cada rostro de forma personalizada: estudiamos tu piel, tus facciones y lo que buscas para conseguir un resultado natural, simétrico y duradero.</p>
+      <p>Higiene impecable, pigmentos de calidad y un trato cercano para que vivas el proceso con total tranquilidad y sin dolor.</p>
+      <div class="sign">Permanent Beauty Co</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec ph dark-overlay" id="galeria" style="background-image:url(images/galeria-fondo.jpg)">
+  <div class="inner">
+    <div class="head reveal"><div class="scr-title">Resultados</div><div class="ser-title">Galería</div></div>
+    <div class="gal reveal">
+      <div class="cell"><div class="ph" style="background-image:url(images/galeria-1.jpg)" role="img" aria-label="Resultado · Mirada"></div></div>
+      <div class="cell"><div class="ph" style="background-image:url(images/galeria-2.jpg)" role="img" aria-label="Resultado · Mirada"></div></div>
+      <div class="cell"><div class="ph" style="background-image:url(images/galeria-3.jpg)" role="img" aria-label="Resultado · Pestañas"></div></div>
+      <div class="cell"><div class="ph" style="background-image:url(images/galeria-4.jpg)" role="img" aria-label="Resultado · Labios"></div></div>
+      <div class="cell"><div class="ph" style="background-image:url(images/galeria-5.jpg)" role="img" aria-label="Resultado · Labios"></div></div>
+      <div class="cell"><div class="ph" style="background-image:url(images/galeria-6.jpg)" role="img" aria-label="Resultado · Labios"></div></div>
+      <div class="cell"><div class="ph" style="background-image:url(images/galeria-7.jpg)" role="img" aria-label="Resultado · Cejas"></div></div>
+      <div class="cell"><div class="ph" style="background-image:url(images/galeria-8.jpg)" role="img" aria-label="Resultado · Cliente"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec wa" id="reservar">
+  <div class="inner reveal">
+    <h2>Reserva tu cita por WhatsApp</h2>
+    <p>Escríbeme y te asesoro sobre la técnica ideal para ti, resolvemos tus dudas y buscamos día y hora.</p>
+    <a href="https://wa.me/34644587949?text=Hola%2C%20quiero%20reservar%20una%20cita" target="_blank">
+      <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20zm4.4-5.6c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.4.2-.4.6-1.2.1-.2 0-.3 0-.5s-.5-1.3-.7-1.7-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3c-.3.3-1 1-1 2.4s1 2.8 1.2 3 2 3.1 5 4.3c1.8.8 2.5.8 3.4.7.5-.1 1.4-.6 1.6-1.1s.2-1 .1-1.1-.2-.2-.5-.3z"/></svg>
+      Escribir por WhatsApp
+    </a>
+  </div>
+</section>
+
+<section class="sec light" id="reviews">
+  <div class="inner">
+    <div class="rev-head reveal"><h2>Reviews</h2><small>@permanent.beauty.co</small></div>
+    <div class="rev-grid reveal">
+      <div class="card-rev">
+        <div class="who"><div class="av">EM</div><b>Eva M.</b></div>
+        <p>He quedado fascinada. Mis cejas han quedado perfectas y eso que no lo tuvo fácil: un resultado muy bonito, armónico y con el color adecuado. La sesión se hace súper amena y no pasas ni un momento de dolor porque está pendiente en todo momento. Me voy feliz, se ha vuelto mi persona de confianza.</p>
+        <div class="stars">★★★★★</div>
+      </div>
+      <div class="card-rev">
+        <div class="who"><div class="av">SM</div><b>Sofía M.</b></div>
+        <p>Estoy encantada con el resultado de mis cejas. No solo quedaron perfectas y muy naturales, sino que el trato fue increíble: cercano, profesional y con mucha paciencia para explicarme cada detalle. Sin duda volveré y la recomiendo al 100%.</p>
+        <div class="stars">★★★★★</div>
+      </div>
+      <div class="card-rev">
+        <div class="who"><div class="av">MT</div><b>Mery T.</b></div>
+        <p>Muy profesional y súper amable, con muchísima paciencia. Me encantó cómo quedaron mis cejas, ojos y labios. Salí contentísima, la recomiendo totalmente.</p>
+        <div class="stars">★★★★★</div>
+      </div>
+      <div class="card-rev">
+        <div class="who"><div class="av">DC</div><b>Dialaa C.</b></div>
+        <p>La recomiendo 100%. Iba con la idea de que me dolería por una experiencia anterior, pero esta vez fue todo lo contrario: cero dolor.</p>
+        <div class="stars">★★★★★</div>
+      </div>
+      <div class="card-rev">
+        <div class="who"><div class="av">KO</div><b>Karina O.</b></div>
+        <p>Muy buen trabajo, me encanta la línea de ojos de arriba y abajo. Súper recomendable y, sobre todo, el trato.</p>
+        <div class="stars">★★★★★</div>
+      </div>
+      <div class="card-rev">
+        <div class="who"><div class="av">E</div><b>Encarnación</b></div>
+        <p>Me encanta, la recomiendo al 100%. Gracias por estar pendiente de todo el proceso.</p>
+        <div class="stars">★★★★★</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec ph dark-overlay" id="faq" style="background-image:url(images/faq-fondo.jpg)">
+  <div class="inner">
+    <div class="head reveal"><div class="scr-title">Preguntas</div><div class="ser-title">Frecuentes</div></div>
+    <div class="faq reveal">
+      <details class="q"><summary>¿Cómo reservo una cita?</summary><div class="a">Escríbeme por WhatsApp o rellena el formulario de contacto. Te asesoro sobre la técnica, vemos tus dudas y buscamos día y hora.</div></details>
+      <details class="q"><summary>¿Duele la micropigmentación?</summary><div class="a">Se aplica anestesia y estoy pendiente en todo momento de tu comodidad. La mayoría de clientas describen la sesión como muy llevadera, incluso sin dolor.</div></details>
+      <details class="q"><summary>¿Cuánto dura el resultado?</summary><div class="a">Según la técnica y tu piel, suele durar entre 1 y 3 años. Se recomienda un retoque de mantenimiento para conservarlo perfecto.</div></details>
+      <details class="q"><summary>¿Cuál es el horario?</summary><div class="a">De lunes a sábado, bajo cita previa. Indícame tu disponibilidad y la ajustamos.</div></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec light" id="contacto">
+  <div class="inner contact">
+    <div class="who reveal">
+      <img src="images/logo.png" alt="Permanent Beauty Co" class="logo-svg">
+      <div class="eyebrow">Contacto</div>
+      <h2>Hablemos</h2>
+      <div class="det">
+<div><b>WhatsApp</b><a href="https://wa.me/34644587949" target="_blank">+34 644 58 79 49</a></div>
+        <div><b>Instagram</b><a href="https://instagram.com/permanent.beauty.co" target="_blank">@permanent.beauty.co</a></div>
+        <div><b>Dónde</b>Carrer de Serdenyà, 274 · Barcelona</div>
+        <div><b>Horario</b>Lun – Sáb · 11:00 – 20:00</div>
+      </div>
+    </div>
+    <div class="form reveal">
+      <div class="row">
+        <div class="f"><label>Nombre</label><input id="f-nombre" type="text"></div>
+        <div class="f"><label>Apellido</label><input id="f-apellido" type="text"></div>
+      </div>
+      <div class="f"><label>Servicio de interés</label><input id="f-servicio" type="text"></div>
+      <div class="f"><label>Teléfono</label><input id="f-tel" type="tel"></div>
+      <div class="f"><label>Mensaje</label><textarea id="f-msg" rows="3"></textarea></div>
+      <button onclick="enviar()">Enviar por WhatsApp</button>
+    </div>
+  </div>
+</section>
+
+<section class="map-full">
+  <iframe src="https://maps.google.com/maps?q=Carrer+de+Serdeny%C3%A0%2C+274%2C+Barcelona&output=embed&hl=es" allowfullscreen loading="lazy"></iframe>
+</section>
+
+<footer>
+  <div class="brand">Permanent Beauty Co</div>
+  <small>© 2026 Permanent Beauty Co · Micropigmentación · Barcelona</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
