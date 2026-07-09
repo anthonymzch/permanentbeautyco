@@ -4,7 +4,7 @@
     {
       "name": "permanentbeautyco",
       "runtimeExecutable": "npx",
-      "runtimeArgs": ["-y", "http-server", "public", "-p", "5500"],
+      "runtimeArgs": ["-y", "http-server", "public", "-p", "5500", "-c-1"],
       "port": 5500
     }
   ]
